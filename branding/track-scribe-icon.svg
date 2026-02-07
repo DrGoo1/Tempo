@@ -1,0 +1,75 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1325" />
+      <stop offset="35%" stop-color="#05070f" />
+      <stop offset="100%" stop-color="#11192c" />
+    </linearGradient>
+    <radialGradient id="halo" cx="32%" cy="22%" r="80%">
+      <stop offset="0%" stop-color="#7b46ff" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#d974a3" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#d974a3" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b46ff" />
+      <stop offset="60%" stop-color="#9873ff" />
+      <stop offset="100%" stop-color="#d974a3" />
+    </linearGradient>
+    <linearGradient id="tempo" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#c1b4ff" />
+      <stop offset="100%" stop-color="#d974a3" />
+    </linearGradient>
+    <linearGradient id="textGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b46ff" />
+      <stop offset="50%" stop-color="#b17dff" />
+      <stop offset="100%" stop-color="#d974a3" />
+    </linearGradient>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="220" fill="url(#bg)" />
+  <rect x="64" y="64" width="896" height="896" rx="220" fill="url(#halo)" />
+  <path d="M256 512c0-176.73 143.27-320 320-320 83.1 0 158.84 31.59 216 83.64-68.94-104.88-188.51-174.64-324-174.64-216.92 0-393 176.08-393 393s176.08 393 393 393c135.49 0 255.06-69.76 324-174.64-57.16 52.05-132.9 83.64-216 83.64-176.73 0-320-143.27-320-320z" fill="#101830" />
+  <path d="M317 512c0-143 116-259 259-259 74.69 0 142.05 31.4 189.04 81.66C720.23 235.06 618.44 169 500 169 308.68 169 153 324.68 153 516s155.68 347 347 347c118.44 0 220.23-66.06 305.04-165.66C717.05 739.6 649.69 771 575 771c-143 0-258-116-258-259z" fill="url(#pulse)" opacity="0.55" />
+  <g transform="translate(378 382)" opacity="0.68">
+    <rect x="0" y="0" width="360" height="240" rx="24" fill="rgba(10,14,26,0.96)" stroke="#1a2645" stroke-width="6" />
+    <rect x="0" y="0" width="60" height="240" fill="#fbfbfe" />
+    <g fill="#05070f">
+      <rect x="0" y="16" width="40" height="20" />
+      <rect x="0" y="48" width="40" height="20" />
+      <rect x="0" y="80" width="40" height="20" />
+      <rect x="0" y="144" width="40" height="20" />
+      <rect x="0" y="176" width="40" height="20" />
+      <rect x="0" y="208" width="40" height="20" />
+    </g>
+    <g stroke="rgba(255,255,255,0.08)" stroke-width="1.5">
+      <path d="M60 30h300" />
+      <path d="M60 60h300" />
+      <path d="M60 90h300" />
+      <path d="M60 120h300" />
+      <path d="M60 150h300" />
+      <path d="M60 180h300" />
+      <path d="M60 210h300" />
+      <path d="M60 240h300" />
+      <path d="M100 0v240" />
+      <path d="M140 0v240" />
+      <path d="M180 0v240" />
+      <path d="M220 0v240" />
+      <path d="M260 0v240" />
+      <path d="M300 0v240" />
+      <path d="M340 0v240" />
+    </g>
+    <rect x="100" y="48" width="60" height="18" rx="6" fill="#efe6ff" />
+    <rect x="168" y="60" width="60" height="18" rx="6" fill="#e5dbff" />
+    <rect x="72" y="146" width="56" height="22" rx="6" fill="#fbf6dd" />
+    <rect x="72" y="176" width="56" height="22" rx="6" fill="#fde7d7" />
+    <rect x="72" y="206" width="56" height="22" rx="6" fill="#f5dada" />
+  </g>
+  <text x="512" y="210" font-size="72" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', sans-serif" fill="url(#textGlow)" letter-spacing="5" stroke="#ffffff" stroke-width="4" paint-order="stroke fill" stroke-linejoin="round">
+    UMBO GUMBO
+  </text>
+  <text x="512" y="760" font-size="62" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', sans-serif" fill="url(#textGlow)" letter-spacing="8" stroke="#ffffff" stroke-width="4" paint-order="stroke fill" stroke-linejoin="round">
+    TRACK
+  </text>
+  <text x="512" y="840" font-size="62" text-anchor="middle" font-family="'Space Grotesk', 'Segoe UI', sans-serif" fill="url(#textGlow)" letter-spacing="8" stroke="#ffffff" stroke-width="4" paint-order="stroke fill" stroke-linejoin="round">
+    SCRIBE
+  </text>
+</svg>

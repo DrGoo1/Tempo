@@ -1,0 +1,37 @@
+{
+  "name": "General MIDI (GM)",
+  "vendor": "gm",
+  "version": 1,
+  "drum_channel": 9,
+  "cc": {
+    "hihat_openness_cc": { "cc": 4, "min": 0, "max": 127, "invert": false, "curve": "linear" }
+  },
+  "notes": {
+    "kick_hit": "C1",
+    "snare_center": "D1",
+    "snare_sidestick": "C#1",
+    "hihat_closed_tip": "F#1",
+    "hihat_pedal_closed": "G#1",
+    "hihat_open_edge_0": "A#1",
+    "ride_bow_tip_1": "D#2",
+    "ride_bell_tip": "F2",
+    "crash_1_crash": "C#2",
+    "splash_crash": "G2"
+  },
+  "fallbacks": {
+    "snare_rimshot": ["snare_center"],
+    "snare_edge": ["snare_center"],
+    "hihat_closed_edge": ["hihat_closed_tip"],
+    "hihat_tight_tip": ["hihat_closed_tip"],
+    "hihat_tight_edge": ["hihat_closed_edge", "hihat_closed_tip"],
+    "hihat_open_tip_2": ["hihat_open_edge_0", "hihat_closed_tip"],
+    "ride_bell_shank": ["ride_bell_tip", "ride_bow_tip_1"],
+    "crash_2_crash": ["crash_1_crash"]
+  },
+  "policies": {
+    "default_note_len_ms": 20,
+    "cymbal_note_len_ms": 70,
+    "choke_mode": "shorten_note",
+    "velocity_curve": "natural"
+  }
+}

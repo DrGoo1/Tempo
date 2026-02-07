@@ -1,0 +1,15 @@
+.DS_Store
+**/__pycache__/
+**/*.pyc
+backend/.venv/
+backend/.cache/
+/.venv/
+frontend/node_modules/
+electron/node_modules/
+electron/dist-app/
+frontend/dist/
+backend/build/
+backend/dist/
+.env
+scripts/.notarytool.env
+secrets/

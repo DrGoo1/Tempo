@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap");
+
+:root {
+	--bg: #05070f;
+	--panel: rgba(16, 20, 34, 0.9);
+	--stroke: rgba(255, 255, 255, 0.16);
+	--accent: rgba(123, 70, 255, 0.9);
+	--font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body {
+	font-family: "Space Grotesk", "Neue Haas Grotesk", "Segoe UI", sans-serif;
+	background: radial-gradient(circle at top, rgba(32, 52, 98, 0.5), transparent 55%), var(--bg);
+	color: #f4f5ff;
+	margin: 0;
+	min-height: 100vh;
+	padding: 24px;
+}
+
+.card {
+	border: 1px solid var(--stroke);
+	border-radius: 18px;
+	padding: 18px;
+	margin-bottom: 16px;
+	background: var(--panel);
+	box-shadow: 0 25px 40px rgba(5, 7, 15, 0.35);
+}
+
+.row {
+	display: flex;
+	gap: 14px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+label {
+	font-size: 12px;
+	color: rgba(255, 255, 255, 0.75);
+}
+
+input,
+select,
+button {
+	padding: 10px;
+	border-radius: 12px;
+	border: 1px solid var(--stroke);
+	background: rgba(255, 255, 255, 0.04);
+	color: inherit;
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	background: linear-gradient(135deg, rgba(123, 70, 255, 0.9), rgba(46, 229, 157, 0.65));
+	font-weight: 700;
+}
+
+small {
+	color: rgba(255, 255, 255, 0.65);
+}
+
+pre {
+	background: rgba(0, 0, 0, 0.45);
+	padding: 14px;
+	border-radius: 12px;
+	overflow: auto;
+	font-family: var(--font-mono);
+}

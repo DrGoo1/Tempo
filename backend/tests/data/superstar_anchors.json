@@ -1,0 +1,812 @@
+[
+  {
+    "t": 0.0,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 0.3806820183699558,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 0.7625014063560542,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 1.1307753178480529,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 1.5035677146038136,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 1.5035677146038136,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 1.8761283738822676,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 2.247531853625052,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 2.6199315456469687,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 2.996773529005667,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 3.3671007056429674,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 3.7408565301617953,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 4.120109642113254,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 4.499350151939139,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 4.499350151939139,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 4.8767494398836275,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 5.262929115589177,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 5.631889256894611,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 6.003814162598602,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 6.381740414907934,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 6.743459491173347,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 7.126886931328118,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 7.497200501249626,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 7.497200501249626,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 7.871497531681501,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 8.246011798612997,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 8.619591270874794,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 8.998717570603123,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 9.371791335844655,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 9.760182913036475,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 10.125355513536856,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 10.503959266756167,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 10.503959266756167,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 10.877127610447282,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 11.241706646051593,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 11.62641987158795,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 11.997701857303486,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 12.375144733011465,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 12.751298325291732,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 13.125344325373984,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 13.498119063932956,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 13.498119063932956,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 13.876811421706748,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 14.25498735156862,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 14.627295852434036,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 15.00399917160057,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 15.375094978088663,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 15.742997179237221,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 16.121325802263414,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 16.498264275934865,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 16.498264275934865,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 16.869373302717175,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 17.255038651007194,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 17.621772467122522,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 17.997570534492045,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 18.37743936591219,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 18.74881248487905,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 19.13207512174154,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 19.503932816844017,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 19.503932816844017,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 19.881686850983687,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 20.247092480952727,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 20.626171004855003,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 20.998872813454096,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 21.369659840931046,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 21.756068492921926,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 22.117171149827644,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 22.497086556928675,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 22.497086556928675,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 22.870446926542684,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 23.24341883278354,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 23.626622518338444,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 24.00376196555912,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 24.380822435294895,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 24.752861618076583,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 25.130278918734533,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 25.499511300774067,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 25.499511300774067,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 25.876323910042917,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 26.254100240128246,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 26.622693672107765,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 26.996679990721727,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 27.37198487177553,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 27.740312044454473,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 28.12363114632705,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 28.50349115733338,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 28.50349115733338,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 28.875092663731245,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 29.258630583258224,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 29.6247848913245,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 30.0001627730294,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 30.373689149892016,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 30.749811868848724,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 31.12405732060986,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 31.496361638499152,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 31.496361638499152,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 31.876633680772816,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 32.24027744544979,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 32.629372527192686,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 33.00312758765047,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 33.379173688653495,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 33.762701682487794,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 34.1250937634228,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 34.50080992033975,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 34.50080992033975,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 34.869838037161045,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 35.24463353375164,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 35.61780091477821,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 35.99613995900779,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 36.371198930134426,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 36.74313969962227,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 37.127814156683115,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 37.502680916703376,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 37.502680916703376,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 37.882574285584255,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 38.26388095061279,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 38.63174255368753,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 39.0014355477403,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 39.376060951267185,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 39.74029852591733,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 40.12006951625208,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 40.49602084236106,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 40.49602084236106,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 40.868236691400845,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 41.24782251105525,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 41.62134986811271,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 42.00216301271915,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 42.37626681769715,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 42.76184896046937,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 43.129002371382455,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 43.50202303205892,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 43.50202303205892,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 43.878160163167905,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 44.23829889392286,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 44.62563012873234,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 44.99600745353627,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 45.37421827599283,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 45.75268959016985,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 46.12476561232871,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 46.50158763661536,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 46.50158763661536,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 46.87561051615852,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 47.257259279520724,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 47.62476892797438,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 48.002556763600516,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 48.37244219362274,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 48.739415815261964,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 49.12113944318605,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 49.49610014827987,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 49.49610014827987,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 49.87313343883457,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 50.25606027419028,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 50.62775480195114,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 51.00097007636693,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 51.38138599308793,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 51.75153386126044,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 52.13049769733459,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 52.503022560902956,
+    "strength": 0.95,
+    "source": "kick"
+  },
+  {
+    "t": 52.503022560902956,
+    "strength": 0.82,
+    "source": "snare"
+  },
+  {
+    "t": 52.87504867978822,
+    "strength": 0.88,
+    "source": "snare"
+  },
+  {
+    "t": 53.243471476997264,
+    "strength": 0.7,
+    "source": "drums"
+  },
+  {
+    "t": 53.6189895831994,
+    "strength": 0.88,
+    "source": "snare"
+  }
+]

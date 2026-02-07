@@ -1,0 +1,48 @@
+{
+  "name": "umbo-gumbo-track-scribe-electron",
+  "private": true,
+  "version": "0.7.1",
+  "main": "main.js",
+  "scripts": {
+    "dev": "cross-env ELECTRON_START_URL=http://localhost:5173 electron .",
+    "start": "electron .",
+    "copy:renderer": "node scripts/copyRenderer.js",
+    "build": "npm run copy:renderer && electron-builder --mac"
+  },
+  "dependencies": {
+    "@julusian/midi": "^3.6.1"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^31.3.1",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.musicpower.umbogumbotrackscribe",
+    "productName": "Umbo Gumbo Track Scribe",
+    "afterSign": "scripts/notarize.js",
+    "directories": {
+      "output": "dist-app"
+    },
+    "mac": {
+      "category": "public.app-category.music",
+      "target": "dmg",
+      "icon": "../branding/TrackScribe.icns",
+      "hardenedRuntime": true,
+      "entitlements": "entitlements.mac.plist",
+      "entitlementsInherit": "entitlements.mac.plist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../backend/dist/trackscribe-backend",
+        "to": "backend"
+      }
+    ]
+  }
+}
